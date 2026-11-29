@@ -1,0 +1,4 @@
+part,files,lines
+semaphore solution,src/shop_sem.c,234
+monitor solution,src/shop_monitor.c,163
+monitor library,src/monitor.c include/monitor.h,139
